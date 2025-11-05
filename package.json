@@ -1,0 +1,5 @@
+{
+  "name": "merge-time-ranges",
+  "main": "mergeTimeRanges.js",
+  "type": "commonjs"
+}
